@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Administration guide
+    url: https://github.com/jkegley/ServiceNow-Guided-Intake/blob/main/docs/manual.md
+    about: Configuration, roles, readiness scoring, API reference and troubleshooting.

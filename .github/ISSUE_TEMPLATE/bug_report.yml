@@ -1,0 +1,51 @@
+name: Bug report
+description: Something in Guided Intake isn't working as documented
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please remove instance URLs, credentials and real requester data before submitting.
+        For security issues, use **Security → Report a vulnerability** instead of a public issue.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: API calls (method, path, body), the role of the calling user, and the profile setup if relevant.
+    validations:
+      required: true
+  - type: input
+    id: release
+    attributes:
+      label: ServiceNow release
+      placeholder: e.g. Zurich Patch 2
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Guided Intake version
+      placeholder: e.g. 0.0.1
+  - type: dropdown
+    id: frontend
+    attributes:
+      label: Front end
+      options:
+        - Claude (MCP)
+        - Microsoft Copilot
+        - Service Portal widget
+        - Direct API calls
+        - Other
+  - type: textarea
+    id: logs
+    attributes:
+      label: System Log lines
+      description: Any lines starting with `[Guided Intake]` or `[Guided Intake API]`.
+      render: text
